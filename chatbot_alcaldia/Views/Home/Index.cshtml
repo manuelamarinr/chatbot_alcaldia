@@ -1,8 +1,95 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Inicio";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<!-- Estilos del botón y animación -->
+<style>
+    .btn-wpp {
+        background: #25D366;
+        color: white;
+        padding: 15px 35px;
+        border-radius: 40px;
+        text-decoration: none;
+        font-size: 20px;
+        font-weight: bold;
+        display: inline-block;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.25);
+        animation: latido 1.8s infinite ease-in-out;
+    }
+
+    @@keyframes latido {
+        0% {
+            transform: scale(1);
+        }
+
+        50% {
+            transform: scale(1.08);
+        }
+
+        100% {
+            transform: scale(1);
+        }
+    }
+
+    .contenedor {
+        max-width: 700px;
+        margin: auto;
+        text-align: center;
+        padding: 28px;
+        background: #ffffff;
+        border-radius: 18px;
+        border-top: 8px solid #1b4f72; /* borde institucional */
+        border-bottom: 8px solid #1b4f72;
+        box-shadow: 0 0 15px rgba(0,0,0,0.15);
+        margin-top: 35px;
+    }
+
+    .footer {
+        margin-top: 35px;
+        color: #555;
+        font-size: 14px;
+    }
+</style>
+
+<div class="contenedor">
+
+    <h1 style="color:#1b4f72; font-weight:bold;">
+        Bienvenido al Chatbot<br>Alcaldía Municipal de La Tebaida
+    </h1>
+
+    <!-- Mensaje de bienvenida profesional -->
+    <p style="font-size:17px; margin-top:10px; color:#2c3e50;">
+        Este asistente virtual ha sido diseñado para brindarte información
+        de manera rápida, clara y eficiente.
+        Puedes comunicarte fácilmente con nosotros escaneando el código QR
+        o utilizando el botón de WhatsApp.
+    </p>
+
+    <!-- Logo pequeño -->
+    <div style="margin-top:20px;">
+        <img src="~/images/logo.alcaldia.png" style="width:120px; border-radius:12px;">
+    </div>
+
+    <p style="margin-top:20px; color:#2c3e50; font-size:18px;">
+        Escanea el siguiente código QR para iniciar conversación vía WhatsApp:
+    </p>
+
+    <!-- QR -->
+    <div style="margin-top:20px;">
+        <img src="~/images/qr.png" style="width:200px; border-radius:12px;">
+    </div>
+
+    <!-- Botón WhatsApp con animación latido -->
+    <div style="margin-top:30px;">
+        <a href="https://wa.me/573175015219" target="_blank" class="btn-wpp">
+            💬 Iniciar Chat por WhatsApp
+        </a>
+    </div>
+
+    <!-- Footer institucional -->
+    <div class="footer">
+        Alcaldía Municipal de La Tebaida – Atención al Ciudadano<br>
+        © 2025 • Todos los derechos reservados
+    </div>
+
 </div>

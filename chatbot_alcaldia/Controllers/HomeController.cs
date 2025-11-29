@@ -1,32 +1,30 @@
-using System.Diagnostics;
-using chatbot_alcaldia.Models;
 using Microsoft.AspNetCore.Mvc;
+using QRCoder;
+using System.Drawing;
+using System.Drawing.Imaging;
 
 namespace chatbot_alcaldia.Controllers
 {
     public class HomeController : Controller
     {
-        private readonly ILogger<HomeController> _logger;
-
-        public HomeController(ILogger<HomeController> logger)
-        {
-            _logger = logger;
-        }
-
         public IActionResult Index()
         {
-            return View();
-        }
+            // URL que abrirá el usuario al escanear el QR
+            string whatsappUrl = "https://wa.me/573175015219";
 
-        public IActionResult Privacy()
-        {
-            return View();
-        }
+            // Ruta donde se guardará el QR dentro del proyecto
+            string path = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "images", "qr.png");
 
-        [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
-        public IActionResult Error()
-        {
-            return View(new ErrorViewModel { RequestId = Activity.Current?.Id ?? HttpContext.TraceIdentifier });
+            // Generar el QR
+            QRCodeGenerator qrGenerator = new QRCodeGenerator();
+            QRCodeData qrCodeData = qrGenerator.CreateQrCode(whatsappUrl, QRCodeGenerator.ECCLevel.Q);
+            QRCode qrCode = new QRCode(qrCodeData);
+            Bitmap qrImage = qrCode.GetGraphic(20);
+
+            // Guardar imagen
+            qrImage.Save(path, ImageFormat.Png);
+
+            return View();
         }
     }
 }
