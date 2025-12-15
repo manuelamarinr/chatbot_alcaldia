@@ -75,8 +75,13 @@
     </p>
 
     <!-- QR -->
+
     <div style="margin-top:20px;">
-        <img src="~/images/qr.png" style="width:200px; border-radius:12px;">
+        <img id="qrImage"
+             src="@ViewBag.QRCodeImage"
+             alt="Código QR para WhatsApp"
+             style="width:200px; border-radius:12px;"
+             onerror="this.onerror=null; this.src='/images/qr-backup.png'; this.alt='QR no disponible'; console.error('No se pudo cargar el QR generado.');" />
     </div>
 
     <!-- Botón WhatsApp con animación latido -->

@@ -1,7 +1,7 @@
 using Microsoft.AspNetCore.Mvc;
 using QRCoder;
-using System.Drawing;
-using System.Drawing.Imaging;
+using System;
+using System.IO; 
 
 namespace chatbot_alcaldia.Controllers
 {
@@ -15,14 +15,20 @@ namespace chatbot_alcaldia.Controllers
             // Ruta donde se guardará el QR dentro del proyecto
             string path = Path.Combine(Directory.GetCurrentDirectory(), "wwwroot", "images", "qr.png");
 
-            // Generar el QR
+            // 1. GENERAR DATOS DEL QR 
             QRCodeGenerator qrGenerator = new QRCodeGenerator();
             QRCodeData qrCodeData = qrGenerator.CreateQrCode(whatsappUrl, QRCodeGenerator.ECCLevel.Q);
-            QRCode qrCode = new QRCode(qrCodeData);
-            Bitmap qrImage = qrCode.GetGraphic(20);
 
-            // Guardar imagen
-            qrImage.Save(path, ImageFormat.Png);
+   
+            PngByteQRCode qrCode = new PngByteQRCode(qrCodeData); 
+            byte[] qrImageBytes = qrCode.GetGraphic(20); 
+
+            
+            System.IO.File.WriteAllBytes(path, qrImageBytes); 
+
+            // 4. Convertir a Base64 para mostrar en la vista 
+            string imageBase64 = Convert.ToBase64String(qrImageBytes);
+            ViewBag.QRCodeImage = "data:image/png;base64," + imageBase64;
 
             return View();
         }
