@@ -1,10 +1,16 @@
 {
   "menus": {
-    "principal": "👋 *Bienvenido a Atención Ciudadana*\n\nSelecciona una opción:\n\n1️⃣ Salud\n2️⃣ Prosperidad Social\n\nEscribe el número de la opción.",
+    "principal": "👋 *Bienvenido a Atención Ciudadana*\n\nSelecciona una opción:\n\n1️⃣ Salud\n2️⃣ Prosperidad Social\n3️⃣ Sisbén\n\nEscribe el número de la opción.",
+
     "salud": "🏥 *Servicios de Salud*\n\n1️⃣ Afiliación EPS\n2️⃣ Régimen\n3️⃣ Traslado / Movilidad / Portabilidad\n4️⃣ PQRS y Medicamentos\n5️⃣ Discapacidad y Cuidador\n6️⃣ Volver al menú principal\n\nEscribe el número de la opción.",
-    "prosperidad": "💰 *Prosperidad Social*\n\n1️⃣ Renta Ciudadana\n2️⃣ Devolución del IVA\n3️⃣ Adulto Mayor\n4️⃣ Volver al menú principal\n\nEscribe el número de la opción."
+
+    "prosperidad": "💰 *Prosperidad Social*\n\n1️⃣ Renta Ciudadana\n2️⃣ Devolución del IVA\n3️⃣ Adulto Mayor\n4️⃣ Volver al menú principal\n\nEscribe el número de la opción.",
+
+    "sisben_menu": "📋 *Servicios Sisbén*\n\n1️⃣ Solicitud encuesta Sisbén IV\n2️⃣ Consulta grupo o puntaje\n3️⃣ Información de grupos Sisbén\n4️⃣ Actualización de datos\n5️⃣ Volver al menú principal\n\nEscribe el número de la opción."
   },
+
   "respuestas": {
+
     "afiliacion": "📌 *¿Cómo me afilio?*\nDebe elegir una EPS y presentar tus documentos. También debes estar registrado en el SISBÉN o Listado Censal si aplicas al régimen subsidiado.\n\n📌 *¿Qué necesito para la afiliación al Régimen subsidiado?*\n• Documento de identidad válido\n• Estar en SISBÉN (grupos A o B o C) o estar registrado en un Listado Censal\n\n📌 *¿Qué poblaciones pertenecen a un listado censal?*\n• Habitantes de calle\n• Adultos mayores en abandono en centros de protección\n• Indígenas\n• Niños bajo protección del ICBF\n• Personas privadas de la libertad\n\n📌 *¿Puedo afiliar a mi familia?*\nSí, puedes afiliar beneficiarios como hijos, pareja o padres dependiendo del régimen.",
 
     "regimen": "📌 *¿Qué necesito para el contributivo?*\n• Tener un empleo o capacidad de pago\n• Documento de identidad\n• Pago de aportes\n\n📌 *¿Cómo verifico mi afiliación?*\nPuedes consultar en la página de ADRES o con tu EPS.\n\n📌 *¿El proceso de desintoxicación es gratis?*\nClaro que sí, es totalmente gratis. Debes estar afiliado a algún régimen de salud; si no cuentas con afiliación, se realizan las acciones pertinentes desde la Dirección Administrativa de Salud.\n\n📌 *¿El apoyo en primeros auxilios psicológicos es gratuito?*\nClaro que sí, es totalmente gratuito. Debes estar afiliado a una EPS y si no lo estás, se realizan las gestiones pertinentes desde la Dirección Administrativa de Salud. Si la persona está en peligro por algo relacionado con salud mental, puede ser ingresada por urgencias y recibir la atención correspondiente.",
@@ -15,12 +21,21 @@
 
     "discapacidad": "♿ *Certificado de discapacidad*\n\nRequisitos:\n• Documento\n• Historia clínica\n\nNo da dinero, solo priorización.\n\n👩‍⚕️ *Cuidador*\nDebe presentar documentos del cuidador y de la persona con discapacidad.",
 
+    "sisben_encuesta": "📋 *Solicitud encuesta Sisbén IV*\n\nDebe acercarse a la oficina del Sisbén con:\n• Copia de los documentos de identidad del grupo familiar\n• Copia de un recibo de servicios públicos para verificar la dirección\n\n⏱ *Tiempo de realización de la encuesta:*\nLa encuesta se realizará entre 1 y 15 días hábiles después de la solicitud.\n\n⚠️ Importante:\n• La encuesta solo se realiza a una persona mayor de edad\n• Debe pertenecer al núcleo familiar a encuestar\n• La encuesta se realiza en el lugar de residencia.",
+
+    "sisben_consulta": "🔎 *Consulta grupo o puntaje Sisbén IV*\n\n1️⃣ Ingresa a:\nhttps://www.sisben.gov.co\n\n2️⃣ Selecciona la opción *'Consulta tu grupo Sisbén'*\n\n3️⃣ Completa la información:\n• Tipo de documento\n• Número de documento\n\n4️⃣ Marca la opción *'No soy un robot'*\n\n5️⃣ Haz clic en *Consultar*\n\n📄 El sistema mostrará tu ficha técnica y el grupo al que perteneces.",
+
+    "sisben_grupos": "📊 *Grupos del Sisbén IV*\n\n• Grupo A: Población en pobreza extrema\n• Grupo B: Población en pobreza moderada\n• Grupo C: Población vulnerable\n• Grupo D: Población no pobre ni vulnerable",
+
+    "sisben_actualizacion": "📌 *Actualización de datos Sisbén IV*\n\nSi cambió tu dirección o no apareces en la base de datos del Sisbén IV, debes acercarte a la oficina del Sisbén de tu municipio con:\n\n• Documento de identidad de la persona del núcleo familiar que realizará la actualización.",
+
     "renta_ciudadana": "📌 *PROGRAMA RENTA CIUDADANA*\n\n📋 *Condiciones:*\n• Hogares en pobreza extrema con niños menores de 6 años (SISBEN A01-A05)\n• Hogares con personas con discapacidad\n\n📝 *Acceso:*\nNo requiere inscripción\n\n💰 *Monto:*\n$500.000\n\n🔄 *Frecuencia:*\nCada 45 días\n\n💳 Pago por SUPERGIROS",
 
     "devolucion_iva": "🧾 *Devolución del IVA*\n\nConsulta en:\nhttps://devolucioniva.prosperidadsocial.gov.co/",
 
     "adulto_mayor": "📌 *PROGRAMA COLOMBIA MAYOR*\n\n📋 *Condiciones:*\n• Mujeres 54+\n• Hombres 59+\n• SISBEN A1-C1\n\n💰 *Monto:*\n$80.000 o $230.000\n\n📝 Inscripción en Alcaldía\n\n💳 Pago por SUPERGIROS\n\n🔄 Mensual"
   },
+
   "contacto": {
     "telefono": "3175006726",
     "correo": "pls@latebaida-quindio.gov.co"
