@@ -1,43 +1,41 @@
 {
   "menus": {
-    "principal": "👋 *Bienvenido a Atención Ciudadana*\n\nSelecciona una opción:\n\n1️⃣ Salud\n2️⃣ Prosperidad Social\n3️⃣ Sisbén\n\nEscribe el número de la opción.",
+    "principal": "👋 *Bienvenido a Atención Ciudadana*\\n\\nSelecciona una opción:\\n\\n1️⃣ Salud\\n2️⃣ Prosperidad Social\\n3️⃣ Sisbén\\n4️⃣ Cursos SENA\\n5️⃣ Agencia Pública de Empleo\\n\\nEscribe el número de la opción.",
 
-    "salud": "🏥 *Servicios de Salud*\n\n1️⃣ Afiliación EPS\n2️⃣ Régimen\n3️⃣ Traslado / Movilidad / Portabilidad\n4️⃣ PQRS y Medicamentos\n5️⃣ Discapacidad y Cuidador\n6️⃣ Volver al menú principal\n\nEscribe el número de la opción.",
+    "salud": "🏥 *Servicios de Salud*\\n\\n1️⃣ Afiliación EPS\\n2️⃣ Régimen\\n3️⃣ Traslado / Movilidad / Portabilidad\\n4️⃣ PQRS y Medicamentos\\n5️⃣ Discapacidad y Cuidador\\n6️⃣ Contacto área salud\\n7️⃣ Volver al menú principal",
 
-    "prosperidad": "💰 *Prosperidad Social*\n\n1️⃣ Renta Ciudadana\n2️⃣ Devolución del IVA\n3️⃣ Adulto Mayor\n4️⃣ Volver al menú principal\n\nEscribe el número de la opción.",
+    "prosperidad": "💰 *Prosperidad Social*\\n\\n1️⃣ Renta Ciudadana\\n2️⃣ Devolución del IVA\\n3️⃣ Adulto Mayor\\n4️⃣ Volver al menú principal",
 
-    "sisben_menu": "📋 *Servicios Sisbén*\n\n1️⃣ Solicitud encuesta Sisbén IV\n2️⃣ Consulta grupo o puntaje\n3️⃣ Información de grupos Sisbén\n4️⃣ Actualización de datos\n5️⃣ Volver al menú principal\n\nEscribe el número de la opción."
+    "sisben_menu": "📋 *Servicios Sisbén*\\n\\n1️⃣ Solicitud encuesta Sisbén IV\\n2️⃣ Consulta grupo o puntaje\\n3️⃣ Información de grupos Sisbén\\n4️⃣ Actualización de datos\\n5️⃣ Volver al menú principal",
+
+    "cursos_menu": "📚 *Cursos SENA y Capacitaciones*\\n\\n1️⃣ Ver cursos disponibles\\n2️⃣ Información de inscripción\\n3️⃣ Requisitos\\n4️⃣ Volver al menú principal",
+
+    "empleo_menu": "💼 *Agencia Pública de Empleo*\\n\\n1️⃣ Vacantes disponibles\\n2️⃣ Operario de Producción\\n3️⃣ Operario de Montacargas\\n4️⃣ Supervisor de Producción\\n5️⃣ Volver al menú principal"
   },
 
   "respuestas": {
 
-    "afiliacion": "📌 *¿Cómo me afilio?*\nDebe elegir una EPS y presentar tus documentos. También debes estar registrado en el SISBÉN o Listado Censal si aplicas al régimen subsidiado.\n\n📌 *¿Qué necesito para la afiliación al Régimen subsidiado?*\n• Documento de identidad válido\n• Estar en SISBÉN (grupos A o B o C) o estar registrado en un Listado Censal\n\n📌 *¿Qué poblaciones pertenecen a un listado censal?*\n• Habitantes de calle\n• Adultos mayores en abandono en centros de protección\n• Indígenas\n• Niños bajo protección del ICBF\n• Personas privadas de la libertad\n\n📌 *¿Puedo afiliar a mi familia?*\nSí, puedes afiliar beneficiarios como hijos, pareja o padres dependiendo del régimen.",
+    "contacto_salud": "📞 *Contacto Área de Salud*\\n\\n☎️ Teléfono: 3175006726\\n📧 Correo: pls@latebaida-quindio.gov.co",
 
-    "regimen": "📌 *¿Qué necesito para el contributivo?*\n• Tener un empleo o capacidad de pago\n• Documento de identidad\n• Pago de aportes\n\n📌 *¿Cómo verifico mi afiliación?*\nPuedes consultar en la página de ADRES o con tu EPS.\n\n📌 *¿El proceso de desintoxicación es gratis?*\nClaro que sí, es totalmente gratis. Debes estar afiliado a algún régimen de salud; si no cuentas con afiliación, se realizan las acciones pertinentes desde la Dirección Administrativa de Salud.\n\n📌 *¿El apoyo en primeros auxilios psicológicos es gratuito?*\nClaro que sí, es totalmente gratuito. Debes estar afiliado a una EPS y si no lo estás, se realizan las gestiones pertinentes desde la Dirección Administrativa de Salud. Si la persona está en peligro por algo relacionado con salud mental, puede ser ingresada por urgencias y recibir la atención correspondiente.",
+    "cursos_disponibles": "📚 *CURSOS DISPONIBLES*\\n\\n🔹 Técnico en Mecánica de Maquinaria Industrial\\n🔹 Técnico en Mampostería\\n🔹 Curso de Manipulación de Alimentos\\n🔹 Curso de Habilidades Blandas y Trabajo en Equipo\\n🔹 Curso de Habilidades Blandas en Formulación de Proyectos\\n🔹 Curso Aceites Esenciales: Extracción, Uso y Aplicaciones\\n🔹 Curso Preparación de Conservas de Frutas y Verduras\\n🔹 Curso Preparación Bebidas a Base de Café\\n🔹 Curso Máquina Plana, Coser y Collarín\\n🔹 Curso Elaboración Productos de Aseo y Velas\\n🔹 Curso Inglés Básico Nivel 1\\n🔹 Curso de Redacción y Ortografía\\n🔹 Curso Generación de Ideas Innovadoras con Design Thinking",
 
-    "movilidad": "📌 *¿Qué es un traslado de EPS?*\nEs el cambio voluntario de una EPS a otra.\n\n📌 *¿Qué necesito para trasladarme?*\n• Haber permanecido mínimo 360 días en tu EPS\n• Estar activo en el sistema\n\n📌 *¿Qué es la movilidad en salud?*\nEs el cambio entre régimen contributivo y subsidiado o viceversa sin cambiar de EPS.\n\n📌 *¿Pierdo servicios con movilidad?*\nNo, continúas con la misma EPS.\n\n📌 *¿Qué es portabilidad?*\nEs el derecho a recibir atención en otra ciudad.\n\n📌 *¿Cómo solicito portabilidad?*\nDebes informarlo a tu EPS.",
+    "cursos_inscripcion": "📝 *Información de Inscripción*\\n\\n📍 Dirección de Turismo y Competitividad\\n🏢 Piso 2 - Centro Administrativo Municipal (CAM)\\n📌 La Tebaida - Quindío\\n👥 Mayores de 16 años\\n⏰ Horarios por definir",
 
-    "pqrs": "📄 *¿Cómo poner una PQRS?*\nPuedes hacerlo en tu EPS, IPS o en la Alcaldía.\n\n⏱ *Tiempo de respuesta:*\n• 15 días general\n• 10 días información\n• 72h riesgo simple\n• 48h priorizado\n• 24h vital\n\n💊 *Medicamentos*\nSi no te los entregan:\n• Solicita soporte\n• Haz PQRS\n• Si es urgente, interpón tutela",
+    "cursos_requisitos": "📋 *Requisitos Generales*\\n\\n✅ Ser mayor de 16 años\\n✅ Documento de identidad\\n✅ Disponibilidad para asistir a la capacitación",
 
-    "discapacidad": "♿ *Certificado de discapacidad*\n\nRequisitos:\n• Documento\n• Historia clínica\n\nNo da dinero, solo priorización.\n\n👩‍⚕️ *Cuidador*\nDebe presentar documentos del cuidador y de la persona con discapacidad.",
+    "vacantes": "📢 *VACANTES DISPONIBLES*\\n\\n🔹 Operario de Producción\\n🔹 Operario de Montacargas\\n🔹 Supervisor de Producción",
 
-    "sisben_encuesta": "📋 *Solicitud encuesta Sisbén IV*\n\nDebe acercarse a la oficina del Sisbén con:\n• Copia de los documentos de identidad del grupo familiar\n• Copia de un recibo de servicios públicos para verificar la dirección\n\n⏱ *Tiempo de realización de la encuesta:*\nLa encuesta se realizará entre 1 y 15 días hábiles después de la solicitud.\n\n⚠️ Importante:\n• La encuesta solo se realiza a una persona mayor de edad\n• Debe pertenecer al núcleo familiar a encuestar\n• La encuesta se realiza en el lugar de residencia.",
+    "operario_produccion": "🏭 *OPERARIO DE PRODUCCIÓN*\\n\\n📋 REQUISITOS:\\n✅ Mayor de edad\\n✅ Bachiller\\n✅ Experiencia como:\\n• Operario de producción\\n• Operario agrícola\\n• Ayudante de construcción\\n• Guarda de seguridad\\n✅ También aplica personal recién egresado del servicio militar",
 
-    "sisben_consulta": "🔎 *Consulta grupo o puntaje Sisbén IV*\n\n1️⃣ Ingresa a:\nhttps://www.sisben.gov.co\n\n2️⃣ Selecciona la opción *'Consulta tu grupo Sisbén'*\n\n3️⃣ Completa la información:\n• Tipo de documento\n• Número de documento\n\n4️⃣ Marca la opción *'No soy un robot'*\n\n5️⃣ Haz clic en *Consultar*\n\n📄 El sistema mostrará tu ficha técnica y el grupo al que perteneces.",
+    "montacargas": "🚜 *OPERARIO DE MONTACARGAS*\\n\\n📋 REQUISITOS:\\n✅ Bachiller\\n✅ Certificado vigente de montacargas\\n✅ Mínimo 6 meses de experiencia\\n✅ Horarios rotativos\\n💰 Salario a convenir",
 
-    "sisben_grupos": "📊 *Grupos del Sisbén IV*\n\n• Grupo A: Población en pobreza extrema\n• Grupo B: Población en pobreza moderada\n• Grupo C: Población vulnerable\n• Grupo D: Población no pobre ni vulnerable",
-
-    "sisben_actualizacion": "📌 *Actualización de datos Sisbén IV*\n\nSi cambió tu dirección o no apareces en la base de datos del Sisbén IV, debes acercarte a la oficina del Sisbén de tu municipio con:\n\n• Documento de identidad de la persona del núcleo familiar que realizará la actualización.",
-
-    "renta_ciudadana": "📌 *PROGRAMA RENTA CIUDADANA*\n\n📋 *Condiciones:*\n• Hogares en pobreza extrema con niños menores de 6 años (SISBEN A01-A05)\n• Hogares con personas con discapacidad\n\n📝 *Acceso:*\nNo requiere inscripción\n\n💰 *Monto:*\n$500.000\n\n🔄 *Frecuencia:*\nCada 45 días\n\n💳 Pago por SUPERGIROS",
-
-    "devolucion_iva": "🧾 *Devolución del IVA*\n\nConsulta en:\nhttps://devolucioniva.prosperidadsocial.gov.co/",
-
-    "adulto_mayor": "📌 *PROGRAMA COLOMBIA MAYOR*\n\n📋 *Condiciones:*\n• Mujeres 54+\n• Hombres 59+\n• SISBEN A1-C1\n\n💰 *Monto:*\n$80.000 o $230.000\n\n📝 Inscripción en Alcaldía\n\n💳 Pago por SUPERGIROS\n\n🔄 Mensual"
+    "supervisor": "👨‍🏭 *SUPERVISOR DE PRODUCCIÓN*\\n\\n📋 REQUISITOS:\\n✅ Hombre o mujer\\n✅ Edad entre 28 y 40 años\\n✅ Técnico o tecnólogo en alimentos\\n✅ Experiencia mínima entre 2 y 3 años\\n✅ Manejo de Excel y Word\\n✅ Conocimientos en rendimientos y mediciones"
   },
 
-  "contacto": {
-    "telefono": "3175006726",
-    "correo": "pls@latebaida-quindio.gov.co"
+  "contactos": {
+    "salud": {
+      "telefono": "3175006726",
+      "correo": "pls@latebaida-quindio.gov.co"
+    }
   }
 }
