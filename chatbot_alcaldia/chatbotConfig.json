@@ -8,9 +8,9 @@
 
     "sisben_menu": "📋 *Servicios Sisbén*\\n\\n1️⃣ Solicitud encuesta Sisbén IV\\n2️⃣ Consulta grupo o puntaje\\n3️⃣ Información de grupos Sisbén\\n4️⃣ Actualización de datos\\n5️⃣ Volver al menú principal",
 
-    "cursos_menu": "📚 *Cursos SENA y Capacitaciones*\\n\\n1️⃣ Ver cursos disponibles\\n2️⃣ Información de inscripción\\n3️⃣ Requisitos\\n4️⃣ Volver al menú principal",
+    "cursos_menu": "📚 *Cursos SENA y Capacitaciones*\\n\\n1️⃣ Ver cursos disponibles\\n2️⃣ Técnicos\\n3️⃣ Tecnólogos\\n4️⃣ Cursos cortos\\n5️⃣ Información e inscripciones\\n6️⃣ Volver al menú principal",
 
-    "empleo_menu": "💼 *Agencia Pública de Empleo*\\n\\n1️⃣ Vacantes disponibles\\n2️⃣ Operario de Producción\\n3️⃣ Operario de Montacargas\\n4️⃣ Supervisor de Producción\\n5️⃣ Volver al menú principal"
+    "empleo_menu": "💼 *Agencia Pública de Empleo*\\n\\n1️⃣ Vacantes disponibles\\n2️⃣ Operario de Producción\\n3️⃣ Operario de Montacargas\\n4️⃣ Supervisor de Producción\\n5️⃣ Diseñador Gráfico\\n6️⃣ Requisitos hoja de vida\\n7️⃣ Entrega hojas de vida\\n8️⃣ Volver al menú principal"
   },
 
   "respuestas": {
@@ -21,15 +21,27 @@
 
     "cursos_inscripcion": "📝 *Información de Inscripción*\\n\\n📍 Dirección de Turismo y Competitividad\\n🏢 Piso 2 - Centro Administrativo Municipal (CAM)\\n📌 La Tebaida - Quindío\\n👥 Mayores de 16 años\\n⏰ Horarios por definir",
 
-    "cursos_requisitos": "📋 *Requisitos Generales*\\n\\n✅ Ser mayor de 16 años\\n✅ Documento de identidad\\n✅ Disponibilidad para asistir a la capacitación",
+    "curso_tecnicos": "📘 *REQUISITOS TÉCNICOS*\\n\\n✅ Diploma o acta de grado\\n✅ Cédula ampliada al 150%\\n✅ ADRES o EPS\\n✅ Dirección\\n✅ Correo electrónico\\n✅ 2 teléfonos de contacto",
 
-    "vacantes": "📢 *VACANTES DISPONIBLES*\\n\\n🔹 Operario de Producción\\n🔹 Operario de Montacargas\\n🔹 Supervisor de Producción",
+    "curso_tecnologos": "📗 *REQUISITOS TECNÓLOGOS*\\n\\n✅ Diploma o acta de grado\\n✅ Cédula ampliada al 150%\\n✅ ADRES o EPS\\n✅ Dirección\\n✅ Correo electrónico\\n✅ 2 teléfonos de contacto",
+
+    "curso_cortos": "📙 *REQUISITOS CURSOS CORTOS*\\n\\n✅ Cédula ampliada al 150%\\n✅ Dirección\\n✅ Correo electrónico\\n✅ 2 teléfonos de contacto",
+
+    "info_inscripciones": "📍 *MAYOR INFORMACIÓN E INSCRIPCIONES*\\n\\nDirección de Turismo y Competitividad\\n🏢 Piso 2 - Alcaldía Municipal de La Tebaida",
+
+    "vacantes": "📢 *VACANTES DISPONIBLES*\\n\\n🔹 Operario de Producción\\n🔹 Operario de Montacargas\\n🔹 Supervisor de Producción\\n🔹 Diseñador Gráfico",
 
     "operario_produccion": "🏭 *OPERARIO DE PRODUCCIÓN*\\n\\n📋 REQUISITOS:\\n✅ Mayor de edad\\n✅ Bachiller\\n✅ Experiencia como:\\n• Operario de producción\\n• Operario agrícola\\n• Ayudante de construcción\\n• Guarda de seguridad\\n✅ También aplica personal recién egresado del servicio militar",
 
     "montacargas": "🚜 *OPERARIO DE MONTACARGAS*\\n\\n📋 REQUISITOS:\\n✅ Bachiller\\n✅ Certificado vigente de montacargas\\n✅ Mínimo 6 meses de experiencia\\n✅ Horarios rotativos\\n💰 Salario a convenir",
 
-    "supervisor": "👨‍🏭 *SUPERVISOR DE PRODUCCIÓN*\\n\\n📋 REQUISITOS:\\n✅ Hombre o mujer\\n✅ Edad entre 28 y 40 años\\n✅ Técnico o tecnólogo en alimentos\\n✅ Experiencia mínima entre 2 y 3 años\\n✅ Manejo de Excel y Word\\n✅ Conocimientos en rendimientos y mediciones"
+    "supervisor": "👨‍🏭 *SUPERVISOR DE PRODUCCIÓN*\\n\\n📋 REQUISITOS:\\n✅ Hombre o mujer\\n✅ Edad entre 28 y 40 años\\n✅ Técnico o tecnólogo en alimentos\\n✅ Experiencia mínima entre 2 y 3 años\\n✅ Manejo de Excel y Word\\n✅ Conocimientos en rendimientos y mediciones",
+
+    "disenador_grafico": "🎨 *DISEÑADOR GRÁFICO*\\n\\n📋 REQUISITOS:\\n✅ Profesional con formación en publicidad o diseño gráfico\\n✅ Experiencia mínima de 1 año\\n\\n🛠 FUNCIONES:\\n• Diseñar\\n• Desarrollar\\n• Adaptar piezas gráficas y visuales\\n\\n💰 Salario a convenir",
+
+    "requisitos_hoja_vida": "📄 *REQUISITOS DE HOJA DE VIDA*\\n\\n✅ Hoja de vida bien diligenciada\\n✅ Foto fondo blanco o azul 3x4\\n✅ Fotocopia de la cédula ampliada al 150%\\n✅ Certificados de estudio\\n(Bachiller, técnico, tecnólogo, profesional y/o cursos adicionales)\\n✅ Cartas laborales\\n✅ Certificado de afiliación EPS\\n✅ Certificado de pensión y cesantías\\n\\n📋 Antecedentes requeridos:\\n• Policía\\n• Medidas correctivas\\n• Contraloría\\n• Procuraduría\\n\\n✅ Carpeta blanca para legajar",
+
+    "entrega_hojas_vida": "📍 *ENTREGA DE HOJAS DE VIDA*\\n\\nLas hojas de vida se reciben en:\\n\\nDirección de Turismo y Competitividad\\n🏢 Piso 2 - Alcaldía Municipal de La Tebaida"
   },
 
   "contactos": {
